@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivo X300 - Exploded Technical Visualization</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+
+    <!-- Preloader Overlay -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">VIVO X300</div>
+            <div class="loader-progress-container">
+                <div class="loader-bar">
+                    <div class="loader-bar-fill" id="loader-fill"></div>
+                </div>
+                <div class="loader-percentage" id="loader-text">0%</div>
+            </div>
+            <div class="loader-status">Preloading high-fidelity exploded assets...</div>
+        </div>
+    </div>
+
+    <!-- Apple-style Fixed Navbar -->
+    <nav class="navbar" id="main-navbar">
+        <div class="nav-container">
+            <div class="nav-brand">VIVO X300</div>
+            <div class="nav-links">
+                <a href="#scrolly-section" class="nav-link active">Overview</a>
+                <a href="#step-frame" class="nav-link">Design</a>
+                <a href="#step-camera" class="nav-link">ZEISS Camera</a>
+                <a href="#step-performance" class="nav-link">Performance</a>
+                <a href="#specs-section" class="nav-link">Specs</a>
+            </div>
+            <div class="nav-cta">
+                <a href="#purchase" class="btn-cta">Buy Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Scroll Scrollytelling Section -->
+    <div class="scroll-container" id="scrolly-section">
+        <div class="sticky-wrapper">
+            <!-- Pinned Canvas for Image Sequence -->
+            <canvas id="exploded-canvas"></canvas>
+            
+            <!-- Radial overlay to ensure contrast and seamless edge blending -->
+            <div class="canvas-overlay"></div>
+        </div>
+
+        <!-- Story Overlay Steps -->
+        <div class="story-container">
+                <!-- Intro Step (Frame 0-10) -->
+                <div class="story-step active centered" id="step-intro">
+                    <span class="tag-accent">Titanium Black Flagship</span>
+                    <h1 class="gradient-text">VIVO X300</h1>
+                    <p class="subtitle">Master the Light</p>
+                    <p class="desc">A masterclass in industrial engineering and optical design. Scroll down to disassemble and explore the internal architecture of our most sophisticated flagship smartphone.</p>
+                    <div class="scroll-indicator">
+                        <span class="scroll-text">Scroll to explore</span>
+                        <div class="mouse-icon">
+                            <div class="wheel"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frame/Chassis Step (Frame 11-27) -->
+                <div class="story-step left-aligned" id="step-frame">
+                    <span class="tag-accent">Chassis & Shielding</span>
+                    <h2>Architectural Precision</h2>
+                    <div class="step-image-wrapper">
+                        <img src="photos of vivo/frame_030.jpg" alt="Architectural Precision Exploded View" class="step-inline-image">
+                    </div>
+                    <p class="desc">The rear satin-finish AG glass panel slides away to expose the core mid-frame, revealing the high-density silicon-carbon battery pack, multi-layered motherboard layout, and structural alloy reinforcement brackets floating in perfect alignment.</p>
+                    <ul class="spec-highlights">
+                        <li>
+                            <span class="spec-label">Frame Material</span>
+                            <span class="spec-value">Aerospace Aluminum Alloy</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Protection Grade</span>
+                            <span class="spec-value">IP68 Dust & Water Resistant</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Chassis Design</span>
+                            <span class="spec-value">Cold-Forged Structural Ribs</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Camera Step (Frame 28-44) -->
+                <div class="story-step right-aligned" id="step-camera">
+                    <span class="tag-accent">ZEISS Camera System</span>
+                    <h2>ZEISS Optical Mastery</h2>
+                    <p class="desc">Observe the three-lens ZEISS optics array separating and floating vertically above the camera module base. The circular sapphire cover glass, metallic lens rings, and hardware OIS stabilization coils lift in precise engineering alignment.</p>
+                    <ul class="spec-highlights">
+                        <li>
+                            <span class="spec-label">Telephoto Lens</span>
+                            <span class="spec-value">ZEISS APO Periscope (OIS)</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Lens Coating</span>
+                            <span class="spec-value">ZEISS T* Anti-Reflective</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Main Sensor</span>
+                            <span class="spec-value">1-inch Custom VCS Sensor</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Performance/Thermal Step (Frame 45-58) -->
+                <div class="story-step left-aligned" id="step-performance">
+                    <span class="tag-accent">Processing & Cooling</span>
+                    <h2>Uncompromising Power</h2>
+                    <p class="desc">The flagship MediaTek Dimensity 9300 processor powers advanced AI computational photography. Heat is aggressively dispersed via copper shields, graphite thermal sheets, and a vapor chamber liquid cooling system.</p>
+                    <ul class="spec-highlights">
+                        <li>
+                            <span class="spec-label">Processor</span>
+                            <span class="spec-value">MediaTek Dimensity 9300 (4nm)</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Thermal Management</span>
+                            <span class="spec-value">Vapor Chamber Liquid Cooling</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Power Core</span>
+                            <span class="spec-value">High-Density Silicon-Carbon Battery</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Outro / Reassembly Step (Frame 59-67) -->
+                <div class="story-step centered" id="step-outro">
+                    <span class="tag-accent">Vivo X300 Flagship</span>
+                    <h2 class="gradient-text">Precision Reassembled</h2>
+                    <p class="desc">Every internal chip, camera bracket, flex connector, and seal snaps back into flawless alignment. A seamless blend of advanced engineering and luxury craftsmanship, locked in Titanium Black.</p>
+                    <div class="cta-buttons">
+                        <a href="#purchase" class="btn btn-primary-gradient">Pre-Order Now</a>
+                        <a href="#specs-section" class="btn btn-glass">Explore Specifications</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!-- Technical Specification Section -->
+    <section class="specs-section" id="specs-section">
+        <div class="specs-container">
+            <div class="section-header">
+                <span class="section-tag">Specifications Sheet</span>
+                <h2 class="section-title">Hardware Architecture</h2>
+                <p class="section-subtitle">Examine the engineering tolerances and hardware capabilities that drive the Vivo X300.</p>
+            </div>
+
+            <div class="specs-grid">
+                <!-- Card 1 -->
+                <div class="spec-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="15" x2="23" y2="15"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="15" x2="4" y2="15"></line></svg>
+                    </div>
+                    <h3>Platform & Processor</h3>
+                    <p class="card-desc">MediaTek Dimensity 9300 chipset with visible motherboard micro-traces and copper shields. Built on 4nm TSMC lithography with an all-large-core architecture for class-leading computing power.</p>
+                    <ul class="card-details">
+                        <li><span>CPU</span> <span>Octa-Core, up to 3.25GHz</span></li>
+                        <li><span>GPU</span> <span>Immortalis-G720 MC12</span></li>
+                        <li><span>NPU</span> <span>MediaTek APU 790</span></li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="spec-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3"></circle></svg>
+                    </div>
+                    <h3>ZEISS Optics & Sensors</h3>
+                    <p class="card-desc">Four-ring ZEISS-certified optical cluster housing the 50MP bionic main sensor, 50MP periscope telephoto lens, 50MP ultra-wide sensor, and laser autofocus sensor, protected by sapphire glass layers.</p>
+                    <ul class="card-details">
+                        <li><span>Primary</span> <span>50MP VCS bionic 1/1.4" OIS</span></li>
+                        <li><span>Telephoto</span> <span>50MP ZEISS APO Periscope OIS</span></li>
+                        <li><span>Ultra-wide</span> <span>50MP 119° ultra-wide field</span></li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="spec-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                    </div>
+                    <h3>Display Technology</h3>
+                    <p class="card-desc">Curved 2K LTPO AMOLED screen. Delivers flawless brightness control, buttery 120Hz scrolling, and professional-grade color accuracy.</p>
+                    <ul class="card-details">
+                        <li><span>Resolution</span> <span>2800 × 1260 pixels (452 ppi)</span></li>
+                        <li><span>Refresh Rate</span> <span>1Hz to 120Hz adaptive LTPO</span></li>
+                        <li><span>Peak Brightness</span> <span>3000 nits (HDR content)</span></li>
+                    </ul>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="spec-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="16" height="10" rx="2" ry="2"></rect><line x1="22" y1="11" x2="22" y2="13"></line></svg>
+                    </div>
+                    <h3>Power & Acoustics</h3>
+                    <p class="card-desc">Large high-density silicon-carbon battery pack. Engineered with dual-cell charging support and high-performance stereo audio components.</p>
+                    <ul class="card-details">
+                        <li><span>Capacity</span> <span>5000 mAh high-capacity core</span></li>
+                        <li><span>Wired Charge</span> <span>120W FlashCharge</span></li>
+                        <li><span>Acoustics</span> <span>Hi-Res Stereo Speakers</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy Section -->
+    <section class="purchase-section" id="purchase">
+        <div class="purchase-content">
+            <span class="tag-accent">Exclusive Flagship Launch</span>
+            <h2>Experience the Future of Mobile Imaging</h2>
+            <p>Order the Vivo X300 in Titanium Black. Ships with premium ZEISS accessory kit and standard structural insurance coverage.</p>
+            <div class="purchase-price">Starting from $899</div>
+            <div class="purchase-actions">
+                <a href="#" class="btn btn-primary-gradient">Pre-Order Now</a>
+                <a href="#" class="btn btn-outline">Find Retailer</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Vivo Inc. All rights reserved. Exploded design renders and layout blueprints created under licensing agreements. ZEISS and the ZEISS logo are registered trademarks of Carl Zeiss AG.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="app.js?v=4"></script>
+</body>
+</html>
